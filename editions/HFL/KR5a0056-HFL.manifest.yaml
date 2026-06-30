@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5a0056/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0056/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上玉珮金璫太極金書上經
+  date: '2015-08-28 23:35:26.252973'
+  source:
+    repository: kanripo
+    path: KR5a0056
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0056_000-HFL.yaml, hash: 'sha256:4638997388b263df0a32f27f5cfdfb9ec21091fd41f7a7d379d50deab6c299d2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0056_000-HFL.markers.yaml, hash: 'sha256:6db2979193dd85042e75534590adbe67c4af5120914dc0eb02382ce9c1a91bfe'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0056_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 6320
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9f3dbe6b7c2fdf96ccf0ab0f771d3a829bb53232aebd252097d58910f0645c55
